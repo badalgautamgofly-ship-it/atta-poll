@@ -1,6 +1,52 @@
-ATTA-POLL
-Online Voting Website
-आपको कौन सा विकल्प पसंद है?
 
-Option A Option B
-अपना वोट चुनें!
+<!DOCTYPE html> code- nnkjn
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name=Attapoll content="width=device-width, initial-scale=1.0">
+<title>ATTA POLL</title>
+<style>
+body {
+  font-family: Arial;
+  background: #f2f4f8;
+  text-align: center;
+  padding: 30px 15px;
+}
+.box {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  max-width: 400px;
+  margin: auto;
+}
+button {
+  display: block;
+  width: 100%;
+  padding: 15px;
+  margin: 12px 0;
+  background: #168b49;
+  color: white;
+  border: 0;
+  border-radius: 8px;
+  font-size: 18px;
+}
+</style>
+</head>
+<body>
+<div class="box">
+<h1>ATTA-POLL</h1>
+<h3>Online Voting Website</h3>
+<h2>आपको कौन सा विकल्प पसंद है?</h2>
+<button onclick="vote('A')">Option A</button>
+<button onclick="vote('B')">Option B</button>
+<p id="result">अपना वोट चुनें!</p>
+</div>
+<script>
+function vote(option) {
+ document.getElementById("result").innerText =
+ "आपने Option " + option + " चुना!";
+}
+</script>
+</body>
+</html>
+
