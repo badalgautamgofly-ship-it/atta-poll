@@ -1,52 +1,58 @@
 
 
 <!DOCTYPE html>
-<html lang="hi">
+<html>
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>ATTA POLL</title>
-<style>
-body {
-  font-family: Arial;
-  background: #f2f4f8;
-  text-align: center;
-  padding: 30px 15px;
-}
-.box {
-  background: white;
-  padding: 25px;
-  border-radius: 15px;
-  max-width: 400px;
-  margin: auto;
-}
-button {
-  display: block;
-  width: 100%;
-  padding: 15px;
-  margin: 12px 0;
-  background: #168b49;
-  color: white;
-  border: 0;
-  border-radius: 8px;
-  font-size: 18px;
-}
-</style>
+  <title>My Referral Code</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    body {
+      font-family: Arial;
+      text-align: center;
+      background: #f2f2f2;
+      padding: 50px 15px;
+    }
+    .box {
+      background: white;
+      padding: 30px;
+      border-radius: 15px;
+      max-width: 350px;
+      margin: auto;
+    }
+    h2 { color: #222; }
+    .code {
+      font-size: 28px;
+      font-weight: bold;
+      color: green;
+      margin: 25px;
+    }
+    button {
+      background: green;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      border-radius: 8px;
+      font-size: 18px;
+    }
+  </style>
 </head>
 <body>
-<div class="box">
-<h1>ATTA-POLL</h1>
-<h3>Online Voting Website</h3>
-<h2>आपको कौन सा विकल्प पसंद है?</h2>
-<button onclick="vote('A')">Option A</button>
-<button onclick="vote('B')">Option B</button>
-<p id="result">अपना वोट चुनें!</p>
-</div>
-<script>
-function vote(option) {
- document.getElementById("result").innerText =
- "आपने Option " + option + " चुना!";
-}
-</script>
+  <div class="box">
+    <h2>My Referral Code</h2>
+    <div class="code" id="code">nnkjn</div>
+    <button onclick="copyCode()">Copy Code</button>
+    <p id="msg"></p>
+  </div>
+
+  <script>
+    function copyCode() {
+      navigator.clipboard.writeText("nnkjn")
+        .then(() => {
+          document.getElementById("msg").innerText =
+            "Code Copied Successfully!";
+        });
+    }
+  </script>
 </body>
 </html>
+
